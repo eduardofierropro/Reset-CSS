@@ -15,6 +15,12 @@ Reset CSS Pro es un reset CSS optimizado que elimina las diferencias entre naveg
 [![Youtube](https://img.shields.io/static/v1?label=&message=aprender%20teoria&color=FF0000&logo=youtube&logoColor=white&style=for-the-badge)](https://youtu.be/bXqPNoYFK8w)
 [![Youtube](https://img.shields.io/static/v1?label=&message=explicación%20del%20código&color=FF0000&logo=youtube&logoColor=white&style=for-the-badge)](https://youtu.be/Foieq2jTajE)
 
+## 🌐 Aprende más en eduardofierro.pro
+
+- Lección en vídeo: [Reset CSS en modo pro](https://eduardofierro.pro/cursos/curso-de-css/reset-css-modo-pro)
+- Lección en vídeo: [Reset CSS: todo lo que debes saber](https://eduardofierro.pro/cursos/curso-de-css/reset-css)
+- Curso gratis: [Curso de CSS](https://eduardofierro.pro/cursos/curso-de-css)
+
 ## Instalación en NPM
 
 Primero debes de instalarlo en tu proyecto con:
