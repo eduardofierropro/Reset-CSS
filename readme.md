@@ -151,5 +151,4 @@ Para que puedas practicar con un código básico.
 
 ## 📄 Licencia 
 
-MIT Public License v3.0
-No puede usarse comercialmente
+Licencia [MIT](LICENSE). Puedes usarlo, modificarlo y compartirlo gratis, también en proyectos comerciales. Si redistribuyes el código, conserva el aviso de copyright y la licencia.
