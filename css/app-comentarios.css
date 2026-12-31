@@ -94,6 +94,10 @@ h1, h2, h3, h4, h5, h6, p, span, a, strong, blockquote, i, b, u, em, mark, del, 
   text-decoration: none;
   text-wrap: pretty;
 }
+/* Títulos: una línea justa, que crece con el tamaño de cada uno */
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.1;
+}
 mark{
   background-color: transparent;
 }
@@ -173,7 +177,7 @@ p svg{
 body {
   min-height: 100vh;
   color:inherit;
-  line-height: 1.5em;
+  line-height: 1.5;
   /* opcional */
   -webkit-hyphens: auto;
       -ms-hyphens: auto;
